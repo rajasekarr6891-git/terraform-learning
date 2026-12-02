@@ -19,7 +19,7 @@ variable "repository_description" {
 variable "repository_visibility" {
   description = "Repository visibility: private, public, or internal."
   type        = string
-  default     = "private"
+  default     = "public"
 
   validation {
     condition     = contains(["private", "public", "internal"], var.repository_visibility)
